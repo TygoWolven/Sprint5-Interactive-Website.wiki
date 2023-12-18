@@ -6,9 +6,9 @@ Voor User Interface Design ga ik mijn website testen op feedback en feedforward.
 
 Zodra je klikt op de filters, komen deze tevoorschijn onder de zoekbalk. Dit is de feedback die je ontvangt op je vorige actie. Als je op de zoekbalk klikt, verwdijnt de placeholder. Dit is feedback om te laten zien dat je kunt beginnen met typen. Doordat er telkens veranderingen zijn in de interface, voelt het voor de gebruiker aan alsof hij de hele tijd in controle is.
 
-***
-
 ![image](https://github.com/TygoWolven/fix-the-flow-interactive-website/assets/144010858/e3f624f2-4a5a-4414-825f-0589ad3a6992)
+
+***
 
 ![image](https://github.com/TygoWolven/fix-the-flow-interactive-website/assets/144010858/93d40544-f284-4647-b8ea-a3a540c5dd68)
 
