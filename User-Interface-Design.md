@@ -10,7 +10,7 @@ Zodra je klikt op de filters, komen deze tevoorschijn onder de zoekbalk. Dit is 
 
 ***
 
-Nu je nog verder in de filters duikt, krijg je wederom te maken met feedback en feedforward. De feedback is dat de dropdown uitklapt. En de feedforward geeft aan dat het pijltje van de dropdown weer omhoog staat, wat aangeeft dat je de dropdown ook weer kunt dichtklappen.
+Nu je nog verder in de filters duikt, krijg je wederom te maken met feedback en feedforward. De feedback is dat de dropdown uitklapt. En de feedforward geeft aan dat het pijltje van de dropdown weer omhoog staat, dat laat zien dat je de dropdown ook weer kunt dichtklappen.
 
 ![image](https://github.com/TygoWolven/fix-the-flow-interactive-website/assets/144010858/93d40544-f284-4647-b8ea-a3a540c5dd68)
 
