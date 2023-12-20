@@ -5,4 +5,4 @@ Ruben ziet dat er een leeslijst is, met een boekenlijst. Daarbij ziet hij een we
 Ruben verteld dat hij zich bevind bij de leeslijst. Dat kon hij zien aan de titel (het straatnaambordje) en het gekleurde label in de navigatiebar.
 
 **Waar kan je naartoe?** <br>
-Ruben  kan naar de homepagina van de oba toe, ik kan naar een filtersysteem, ik kan naar de detailpagina van de boeken die in de lijst staan.
+Ruben ziet dat hij naar de homepagina van de oba toe kan, naar een filtersysteem voor de boeken, en naar de detailpagina van de boeken die in de leeslijst staan. Daarnaast ziet hij in de navigatiebalk de overige pagina's staan waar hij naar toe kan.
